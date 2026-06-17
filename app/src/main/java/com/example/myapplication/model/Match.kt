@@ -1,0 +1,46 @@
+package com.example.myapplication.model
+
+import com.google.gson.annotations.SerializedName
+import java.io.Serializable
+
+data class Match(
+    @SerializedName("matchId") val matchId: String? = null,
+    @SerializedName("leagueType") val leagueType: Int? = null,
+    @SerializedName("leagueId") val leagueId: String? = null,
+    @SerializedName("leagueName") val leagueName: String? = null,
+    @SerializedName("leagueShortName") val leagueShortName: String? = null,
+    @SerializedName("leagueColor") val leagueColor: String? = null,
+    @SerializedName("subLeagueId") val subLeagueId: String? = null,
+    @SerializedName("subLeagueName") val subLeagueName: String? = null,
+    @SerializedName("matchTime") val matchTime: Long? = null,
+    @SerializedName("halfStartTime") val halfStartTime: Long? = null,
+    @SerializedName("status") val status: Int? = null,
+    @SerializedName("homeId") val homeId: String? = null,
+    @SerializedName("homeName") val homeName: String? = null,
+    @SerializedName("awayId") val awayId: String? = null,
+    @SerializedName("awayName") val awayName: String? = null,
+    @SerializedName("homeScore") val homeScore: Int? = null,
+    @SerializedName("awayScore") val awayScore: Int? = null,
+    @SerializedName("homeHalfScore") val homeHalfScore: Int? = null,
+    @SerializedName("awayHalfScore") val awayHalfScore: Int? = null,
+    @SerializedName("homeRed") val homeRed: Int? = null,
+    @SerializedName("awayRed") val awayRed: Int? = null,
+    @SerializedName("homeYellow") val homeYellow: Int? = null,
+    @SerializedName("awayYellow") val awayYellow: Int? = null,
+    @SerializedName("homeCorner") val homeCorner: Int? = null,
+    @SerializedName("awayCorner") val awayCorner: Int? = null,
+    @SerializedName("homeRank") val homeRank: String? = null,
+    @SerializedName("awayRank") val awayRank: String? = null,
+    @SerializedName("season") val season: String? = null,
+    @SerializedName("round") val round: String? = null,
+    @SerializedName("group") val group: String? = null,
+    @SerializedName("location") val location: String? = null,
+    @SerializedName("weather") val weather: String? = null,
+    @SerializedName("temperature") val temperature: String? = null,
+    @SerializedName("explain") val explain: String? = null,
+    @SerializedName("hasLineup") val hasLineup: Boolean? = null,
+    @SerializedName("neutral") val neutral: Boolean? = null,
+    @SerializedName("injuryTime") val injuryTime: Int? = null,
+    @SerializedName("var") val videoAssistantReferee: String? = null,
+    @SerializedName("updateTime") val updateTime: Long? = null
+) : Serializable
